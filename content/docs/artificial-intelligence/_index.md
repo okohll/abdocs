@@ -48,6 +48,8 @@ On connecting, the user will be sent to an Agilebase page which asks if they wan
 
 If you want to later change that selection, please disconnect and reconnect the connector, or MCP server, in the third party software.
 
+> Technical note: if your AI client needs to know the type of MCP server it's `HTTP Streaming`. Usually setup is automatic and you won't need that info.
+
 ### Usage
 Once connected, simply chat to the system. Use the word Agilebase to prompt the connector. For example, 'What are the project statuses in Agilebase?' or 'In Agilebase, how would I create a report to show monthly sales totals?'
 
