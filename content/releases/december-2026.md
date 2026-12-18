@@ -3,10 +3,8 @@ title: "End of year release 2026"
 date: 2026-09-29T09:45:55+01:00
 type: docs
 weight: 30
-description: What will be coming up for Agilebase?
+description: As we reach the end of the year, here's one final release with a quick summary of new features.
 ---
-As we reach the end of the year, here's one final release with a quick summary of new features.
-
 * Our AI Connector is being beta tested by customers. The full launch will be in the new year, in the meantime all we'll say is that initial findings have been that it seems to be adding great value, with comments like "my mind was blown with what it could do". If you'd like to be inducted into beta testing as well, please let us know, it's now open to all.
 * Infrastructure move - many customers have been migrated and now control their own release procedures, benefiting from improved robustness and performance. This will be completed for all as the new year starts.
 * We've replaced a part of our stack called Hibernate. What this means is simply more reliable schema changes, an end to 'persistence' errors and faster schema actions such as privilege setting or view cloning.
