@@ -66,7 +66,7 @@ However if you want to handle the link yourself, e.g. turn it into a button or a
 
 e.g. in a HTML email (see below),
 
-`<a href='{ab_record_url}`><button>Open item</button></a>`
+`<a href='{ab_record_url}'><button>Open item</button></a>`
 
 ## Rich text (HTML) emails
 HTML emails can now be sent by apps built on the Agilebase platform.
