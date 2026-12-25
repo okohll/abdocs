@@ -49,12 +49,24 @@ Note in the To: field, you can include email addresses manually, or merge them i
 ### Including attachments
 If you add a file field to the view, it will be added to the outgoing email as an attachment. Note the ID field for the file field's parent table also needs to be present, which should happen automatically.
 
-### Including record history
+### Including additional information
 To include a log of recent updates to a record (since the last notification was sent), just add the line
 
-`ab_record_history`
+`{ab_record_history}`
 
 to the body of the email.
+
+A link to the record will be added to the bottom of the email if
+* there's no 'From:' manually specified
+* there are no attachments
+
+However if you want to handle the link yourself, e.g. turn it into a button or a styled link, you can include the following code:
+
+`{ab_record_url}`
+
+e.g. in a HTML email (see below),
+
+`<a href='{ab_record_url}`><button>Open item</button></a>`
 
 ## Rich text (HTML) emails
 HTML emails can now be sent by apps built on the Agilebase platform.
